@@ -1,0 +1,14 @@
+# Compiled Java class files
+*.class
+
+# Jar files (add your own connector manually)
+*.jar
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.iml
